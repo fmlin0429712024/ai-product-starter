@@ -1,0 +1,28 @@
+name: Hypothesis
+description: One belief about the product to measure before building more.
+labels: [hypothesis]
+body:
+  - type: textarea
+    id: belief
+    attributes: {label: We believe, description: "e.g. A pricing analyst finishes a bid faster with the agent than with the spreadsheet."}
+    validations: {required: true}
+  - type: input
+    id: metric
+    attributes: {label: Metric, description: "The one number that tells us. e.g. minutes per bid"}
+    validations: {required: true}
+  - type: input
+    id: pass
+    attributes: {label: Pass line, description: "Continue if … e.g. at least 30% faster"}
+    validations: {required: true}
+  - type: input
+    id: kill
+    attributes: {label: Kill line, description: "Stop or pivot if … e.g. under 10% faster"}
+    validations: {required: true}
+  - type: textarea
+    id: test
+    attributes: {label: Cheapest test, description: "How we measure it with the least work. Who, how many, by when."}
+    validations: {required: true}
+  - type: dropdown
+    id: status
+    attributes: {label: Status, options: [unvalidated, testing, validated, killed]}
+    validations: {required: true}

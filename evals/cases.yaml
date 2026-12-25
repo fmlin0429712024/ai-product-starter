@@ -1,0 +1,8 @@
+# One case per entry. Given / When / Then keeps it readable for the business.
+- id: E1
+  layer: code
+  given: "a typical input"
+  when: "the product runs"
+  then: "the output matches the expected value within tolerance"
+  expected: 42
+  tolerance: 0.01
