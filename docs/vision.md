@@ -10,6 +10,13 @@ A starter for building AI products the way a disciplined one-person company woul
 - **SDLC** makes sure what gets built is built right: issues → PRs, CI, review, a human at every gate.
 - **AI works in both:** inside the product (agents, skills) and inside the delivery loop (review, drafting, judging). Workflows decide *when*, skills decide *how*.
 
+## Where this starts: the boundary
+Every product begins in an **inner loop**: a dinner with a client, a talk with a subject-matter expert, meeting notes, recordings, background reading, a quick hello-world on a laptop. That loop is fast, informal and human, and it should stay that way. This template doesn't replace it and doesn't show it.
+
+It starts at the moment that question arrives: *we have a spark and some notes. Then what?* From the first issue on, the **outer loop** takes over: hypotheses with numbers, PRs, CI, review, a human at every gate. Keep drafting locally as fast as you like; hand in through the pipeline.
+
+So this is not a magic tool that makes you good on day one. It's the disciplined path from a promising idea to a product you can trust.
+
 ## The family
 | Repo | Role |
 |---|---|
@@ -28,7 +35,11 @@ The template is grown from real projects, not designed up front. What both use g
 ## Roadmap
 - **v0.1 (now):** PDLC skeleton (hypothesis template, evals, decision log) + light SDLC (CI, AI review skill, house rules, setup script).
 - **Next:** fill the PDLC half from what MA bid pricing actually uses: an eval runner, the hypothesis → decision rhythm, the eval-gate in CI.
-- **Later, if earned:** an optional "production pack" from the scorecard (dev → prod deploy, release QA, data contracts, ops checks), and reusable workflows shared from this repo instead of copied.
+- **Later, if earned: two delivery packs, one CI.** Everything up to the merge is the same; only where the product goes differs. Pick one when a decision says it's time:
+  - **Local pack** (skills / plugins on the user's machine): tag a version → CI tests and packages the plugin → GitHub Release. No infra. Proven first in MA bid pricing.
+  - **Cloud pack** (from the scorecard): Terraform + CD dev → prod with sign-off, release QA, data contracts, ops checks.
+  - It's usually one-way: local first, cloud once someone needs it in production. The scorecard itself began as local HTML shared with the team, and moved to cloud and CI/CD only when it had to be official. Record the move in `docs/decisions.md`.
+- Reusable workflows shared from this repo instead of copied.
 
 ## For the next AI working here
 Read `CLAUDE.md`, then this file. Change the template only when a real project shows the change is needed, and say which one.
