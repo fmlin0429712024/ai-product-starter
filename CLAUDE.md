@@ -1,5 +1,7 @@
 # Notes for AI assistants working on this repo
 
+Start with `docs/vision.md`: what this template is for and how it grows.
+
 **Two loops.** PDLC asks *is it worth building?* (hypotheses, evals, decisions). SDLC asks *is it built right?* (issues, PRs, CI, review). Don't build what no hypothesis asked for.
 
 - **Small and textbook.** The mainstream approach, kept small. Fewer switches is better; every manual trigger is listed in `docs/switches.md`.

@@ -37,6 +37,7 @@ flowchart LR
 | `.github/workflows/ai-review.yml` | SDLC | AI reviewer, only when a PR has the `claude-review` label |
 | `.claude/skills/pr-review/` | SDLC | The reviewer's judgment, as a skill |
 | `CLAUDE.md` | both | House rules for AI assistants |
+| `docs/vision.md` | both | Why this exists, the repo family, the roadmap |
 | `docs/switches.md` | both | Every manual trigger and what it costs |
 
 **Workflows decide *when*, skills decide *how*.** Deterministic steps live in `.github/workflows/`; LLM judgment lives in `.claude/skills/`, each with a clear input → output, testable alone in chat before CI runs it.
