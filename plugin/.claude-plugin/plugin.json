@@ -1,0 +1,7 @@
+{
+  "name": "your-product",
+  "version": "0.1.0",
+  "description": "One line: what the product does for its user. Replace this placeholder.",
+  "author": {"name": "Your name"},
+  "license": "MIT"
+}

@@ -11,4 +11,6 @@ Start with `docs/1-inception/vision.md`: what this template is for and how it gr
 - **Workflows vs skills.** `.github/workflows/` = deterministic orchestration (when, in what order). `.claude/skills/` = LLM judgment (how), each with a clear input → output. Scripts are plumbing only; no prompt text in workflows or scripts.
 - **Ask before you assume** the next step should always happen: if skipping it could cause harm, it belongs in a workflow, not a skill.
 - **Step back at every milestone.** When a milestone closes, propose one structural improvement unprompted.
+- **Agents decide, tools compute.** Any number a user sees comes from a script in `plugin/`, never from the model's arithmetic. Each skill states its Input and Output.
+- **The plugin is the product.** `plugin/` is the only thing shipped. Evals, dev tools and platform skills (`.claude/`) never ship.
 - Synthetic data only, unless the owner says otherwise.

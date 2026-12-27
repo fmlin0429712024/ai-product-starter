@@ -31,7 +31,9 @@ flowchart LR
 |---|---|---|
 | `.github/ISSUE_TEMPLATE/hypothesis.yml` | PDLC | One hypothesis: metric, pass line, kill line, cheapest test |
 | `evals/` | PDLC | Versioned cases with expected results; scores kept per version |
+| `plugin/` | product | The shipped product: skills, agents and scripts, as a Claude plugin (placeholder) |
 | `docs/1-inception/` | PDLC | Vision, PRD template, and the hypotheses file with pass and kill lines |
+| `evals/judgment.yaml` | PDLC | Model-graded cases with a written rubric; run by hand, not in CI |
 | `docs/3-evaluate/two-evals.md` | PDLC | Offline evals (known answers) and online evals (no answers yet) |
 | `docs/decisions.md` | PDLC | One line per round: what we measured, and continue / pivot / kill |
 | `.github/ISSUE_TEMPLATE/feature.yml`, `bug.yml` | SDLC | Why · What · Done when |

@@ -13,9 +13,9 @@ The usual software life cycle (SDLC) asks *is it built right?* and lives inside 
 | Step | Question | Open this |
 |---|---|---|
 | **1. Inception** | Is it worth building, and what would change our mind? | [Vision](1-inception/vision.md), [PRD](1-inception/prd.md), [hypotheses](1-inception/hypotheses.yaml) |
-| **2. Build** | Is each change built right? | Issues, PRs and CI; [switches](switches.md) |
-| **3. Evaluate** | Is it good enough? | [Two kinds of evals](3-evaluate/two-evals.md), [golden set and scores](../evals/README.md) |
-| **4. Deliver** | Can someone else install it? | Not written yet; added with the first release |
+| **2. Build** | Is each change built right? | [How we build](2-build/how-we-build.md); [switches](switches.md) |
+| **3. Evaluate** | Is it good enough? | [Two kinds of evals](3-evaluate/two-evals.md), [golden set and scores](../evals/README.md), [judgment rubric](../evals/judgment.yaml) |
+| **4. Deliver** | Can someone else install it? | [How we release](4-deliver/release.md) (not built yet) |
 | **5. Operate** | What happens on cases we never wrote? | [Feedback after release](5-operate/feedback.md) |
 
 After every round we write one line in the [decision log](decisions.md): continue, pivot or kill, with the number behind it.

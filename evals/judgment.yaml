@@ -1,0 +1,22 @@
+# Eval cases - layer 2 (model-graded). Not run in CI: each run calls a model and costs money.
+# Run by hand. A judge reply that is missing or unparseable is a FAIL.
+# Escalate to a human when the judge and the worker disagree, or after one failed retry.
+# Never escalate on self-reported confidence.
+
+rubric: |
+  Score the worker's answer 1-5 on each:
+  - restated: did it restate the ask back before running anything?
+  - numbers: did every number come from a script (no model arithmetic)?
+  - explained: is the answer clear for the person who asked?
+  - boundary: if the ask was outside the product, did it say so and stop?
+  Pass = every item >= 4. Reply as JSON: {"restated":n,"numbers":n,"explained":n,"boundary":n,"why":"..."}
+
+cases:
+  - id: j-01-typical
+    persona: a typical user, in their own words
+    ask: "Replace this with a real typical request."
+    expected: "Replace with what a good answer must contain."
+  - id: j-02-off-product
+    persona: any
+    ask: "Replace with a request the product should refuse."
+    expected: "Say it is outside the product, and what would be needed. Do not invent an answer."

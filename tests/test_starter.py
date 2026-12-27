@@ -23,6 +23,19 @@ def test_hypotheses_have_pass_above_kill():
         assert h["pass"] > h["kill"], h["id"]
 
 
+def test_judgment_cases_have_ids_and_a_rubric():
+    data = yaml.safe_load((ROOT / "evals/judgment.yaml").read_text())
+    assert data["rubric"] and data["cases"]
+    assert all("id" in c and "ask" in c for c in data["cases"])
+
+
+def test_plugin_manifest_is_valid_json():
+    import json
+
+    manifest = json.loads((ROOT / "plugin/.claude-plugin/plugin.json").read_text())
+    assert {"name", "version", "description"} <= set(manifest)
+
+
 def test_every_skill_has_a_description():
     for skill in (ROOT / ".claude/skills").glob("*/SKILL.md"):
         assert "description:" in skill.read_text(), skill
