@@ -50,7 +50,10 @@ flowchart LR
 
 1. **Use this template** → name the repo, write its one-line description.
 2. Clone it, then run `scripts/setup.sh` once. It creates the labels and lists the settings a template can't copy (secrets, Actions permissions, branch protection).
-3. Open the first issue from the **Hypothesis** template.
+3. Write the PRD in `docs/1-inception/prd.md`, from the first conversation: the story, and where AI makes the judgment call.
+4. Replace the example in `docs/1-inception/hypotheses.yaml` with your first hypothesis. Its pass line must sit above its kill line.
+5. Rename the `plugin/` placeholder to your product, and mark every golden set case in `evals/cases.yaml` as `synthetic`.
+6. Open the first issue from the **Hypothesis** template, and link it to the hypothesis.
 
 ## Not included (yet)
 
