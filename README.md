@@ -31,13 +31,15 @@ flowchart LR
 |---|---|---|
 | `.github/ISSUE_TEMPLATE/hypothesis.yml` | PDLC | One hypothesis: metric, pass line, kill line, cheapest test |
 | `evals/` | PDLC | Versioned cases with expected results; scores kept per version |
+| `docs/1-inception/` | PDLC | Vision, PRD template, and the hypotheses file with pass and kill lines |
+| `docs/3-evaluate/two-evals.md` | PDLC | Offline evals (known answers) and online evals (no answers yet) |
 | `docs/decisions.md` | PDLC | One line per round: what we measured, and continue / pivot / kill |
 | `.github/ISSUE_TEMPLATE/feature.yml`, `bug.yml` | SDLC | Why · What · Done when |
 | `.github/workflows/ci.yml` | SDLC | Tests on every PR |
 | `.github/workflows/ai-review.yml` | SDLC | AI reviewer, only when a PR has the `claude-review` label |
 | `.claude/skills/pr-review/` | SDLC | The reviewer's judgment, as a skill |
 | `CLAUDE.md` | both | House rules for AI assistants |
-| `docs/vision.md` | both | Why this exists, the repo family, the roadmap |
+| `docs/README.md` | both | The phase map: which folder answers which question |
 | `docs/switches.md` | both | Every manual trigger and what it costs |
 
 **Workflows decide *when*, skills decide *how*.** Deterministic steps live in `.github/workflows/`; LLM judgment lives in `.claude/skills/`, each with a clear input → output, testable alone in chat before CI runs it.

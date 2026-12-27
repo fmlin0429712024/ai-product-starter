@@ -1,5 +1,8 @@
 # One case per entry. Given / When / Then keeps it readable for the business.
+# status: synthetic (written by us) or expert-signed (accepted by a named expert, with a date).
+# Keep some cases held out: don't tune the product against them.
 - id: E1
+  status: synthetic
   layer: code
   given: "a typical input"
   when: "the product runs"

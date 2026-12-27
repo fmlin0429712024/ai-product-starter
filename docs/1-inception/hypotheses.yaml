@@ -1,0 +1,12 @@
+# The hypotheses this product rests on, written before the result.
+# Higher is better for every metric: at or above pass -> continue, at or below kill -> stop, in between -> pivot.
+# Judge a version on at least 3 runs. Each hypothesis also has a GitHub issue (label `hypothesis`).
+# The entry below is an example. Replace it with your first real hypothesis.
+hypotheses:
+  - id: H1-example
+    issue: 1
+    statement: A reviewer can tell a sound answer from a flawed one, so we can trust its marks.
+    metric: share of planted faults the reviewer catches, on a locked set of examples
+    pass: 0.90
+    kill: 0.70
+    status: "unvalidated: no evidence yet"
