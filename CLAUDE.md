@@ -1,6 +1,6 @@
 # Notes for AI assistants working on this repo
 
-Start with `docs/1-inception/vision.md`: what this template is for and how it grows. The phase map is in `docs/README.md`.
+Start with `docs/1-inception/vision.md`: what this template is for and how it grows. The phase map is in `docs/README.md`. `docs/` is how we work; `domain/` is what this project is about.
 
 **Two loops.** PDLC asks *is it worth building?* (hypotheses, evals, decisions). SDLC asks *is it built right?* (issues, PRs, CI, review). Don't build what no hypothesis asked for.
 

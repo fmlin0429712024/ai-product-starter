@@ -32,6 +32,7 @@ flowchart LR
 | `.github/ISSUE_TEMPLATE/hypothesis.yml` | PDLC | One hypothesis: metric, pass line, kill line, cheapest test |
 | `evals/` | PDLC | Versioned cases with expected results; scores kept per version |
 | `plugin/` | product | The shipped product: skills, agents and scripts, as a Claude plugin (placeholder) |
+| `domain/` | product | The project's own subject matter: brief, specs, business rules |
 | `docs/1-inception/` | PDLC | Vision, PRD template, and the hypotheses file with pass and kill lines |
 | `evals/judgment.yaml` | PDLC | Model-graded cases with a written rubric; run by hand, not in CI |
 | `docs/3-evaluate/two-evals.md` | PDLC | Offline evals (known answers) and online evals (no answers yet) |
@@ -50,7 +51,7 @@ flowchart LR
 
 1. **Use this template** → name the repo, write its one-line description.
 2. Clone it, then run `scripts/setup.sh` once. It creates the labels and lists the settings a template can't copy (secrets, Actions permissions, branch protection).
-3. Write the PRD in `docs/1-inception/prd.md`, from the first conversation: the story, and where AI makes the judgment call.
+3. Put what the product is about in `domain/` (a brief is enough). Write the PRD in `docs/1-inception/prd.md`, from the first conversation: the story, and where AI makes the judgment call.
 4. Replace the example in `docs/1-inception/hypotheses.yaml` with your first hypothesis. Its pass line must sit above its kill line.
 5. Rename the `plugin/` placeholder to your product, and mark every golden set case in `evals/cases.yaml` as `synthetic`.
 6. Open the first issue from the **Hypothesis** template, and link it to the hypothesis.

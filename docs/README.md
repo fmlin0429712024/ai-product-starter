@@ -2,6 +2,8 @@
 
 **Hypothesis, build, learn.** That is the product development life cycle (PDLC) in three beats.
 
+How we work is here in `docs/`. What this project is about is in [`domain/`](../domain/README.md).
+
 | Beat | What happens | Folders |
 |---|---|---|
 | **Hypothesis** | Write down what winning and losing look like, before the result | 1 Inception |
